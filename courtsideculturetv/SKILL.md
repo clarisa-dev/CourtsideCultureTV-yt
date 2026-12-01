@@ -36,11 +36,14 @@ menentukan standar channel-nya.
   jembatan eskalasi.
 - Dilarang: format dokumenter/mini-dokumenter, pembuka "What if I told
   you…", mengejar rumor harian.
-- Gate 48 jam: lolos bila stayed-to-watch ≥60% + APV ≥80% + komentar
-  >0 → buat sekuel/varian segera. Breakout: stayed >75% + APV ~100%.
-  Gagal bila stayed <50% dan APV <70% → ganti frame/judul sekali, lalu
-  tinggalkan eksekusinya. Format B1 "nilai sendiri" dinilai dari
-  komentar, bukan views. Views hari pertama bukan sinyal.
+- Gate 48 jam (angka resmi di `yt-gate/standards.yaml`, dihitung
+  `yt-gate/gate.py`): lolos bila stayed-to-watch ≥60% + APV ≥80% +
+  komentar ≥1 dan ≥1 per 1.000 views → buat sekuel/varian segera.
+  Breakout: stayed >75% + APV ~100%. Gagal bila stayed <50% dan APV
+  <70% → ganti frame/judul sekali, lalu tinggalkan eksekusinya. Views
+  di bawah min_views 500 = inconclusive (bukan gagal) — sampel terlalu
+  kecil untuk vonis. Format B1 "nilai sendiri" dinilai dari komentar,
+  bukan views. Views hari pertama bukan sinyal.
 
 ## Long-form (anchor + murah)
 
